@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMMAILUX — Timeless Collection | Luxury Skincare</title>
+<meta name="description" content="EMMAILUX Timeless Collection. Luxury skincare. Beauty has no expiration date.">
+<style>
+  :root{
+    --black:#050505; --coal:#0d0d0f; --panel:#111113;
+    --gold:#c9a227; --gold-light:#e8cf7a; --gold-deep:#8a6d1c;
+    --ivory:#f3ead3; --muted:#a99f83;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--black);color:var(--ivory);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  a{color:var(--gold-light);text-decoration:none}
+  .gold-line{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto}
+  /* HERO */
+  .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 20px;background:radial-gradient(ellipse at 50% 30%,#1a1a1e 0%,var(--black) 65%)}
+  .hero img.logo{width:min(520px,86vw);height:auto;filter:drop-shadow(0 0 34px rgba(201,162,39,.25))}
+  .hero .slogan{margin-top:28px;font-style:italic;font-size:clamp(20px,3.4vw,30px);letter-spacing:.14em;color:var(--gold-light)}
+  .hero .sub{margin-top:14px;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--muted)}
+  .cta{margin-top:42px;display:inline-block;padding:15px 44px;border:1px solid var(--gold);color:var(--gold-light);letter-spacing:.3em;text-transform:uppercase;font-size:13px;transition:.3s;background:rgba(201,162,39,.04)}
+  .cta:hover{background:var(--gold);color:#0a0a0a}
+  /* SECTIONS */
+  section{padding:90px 20px;max-width:1100px;margin:0 auto;text-align:center}
+  h2{font-size:clamp(26px,4vw,38px);font-weight:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--ivory)}
+  h2 .accent{color:var(--gold)}
+  .kicker{font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .lead{max-width:720px;margin:26px auto 0;color:#d8cfb4;font-size:17px}
+  /* PRODUCTS */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:54px}
+  .card{background:linear-gradient(180deg,var(--panel),var(--coal));border:1px solid rgba(201,162,39,.35);padding:44px 28px 38px;transition:.3s}
+  .card:hover{border-color:var(--gold);transform:translateY(-4px)}
+  .card .no{font-size:12px;letter-spacing:.4em;color:var(--gold)}
+  .card h3{margin:16px 0 12px;font-size:21px;font-weight:normal;letter-spacing:.12em;text-transform:uppercase}
+  .card p{color:#cfc5a6;font-size:15px}
+  .card .soon{margin-top:22px;display:inline-block;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-light);border:1px solid rgba(201,162,39,.5);padding:8px 18px}
+  /* MEN */
+  .men{background:linear-gradient(180deg,transparent,rgba(201,162,39,.05),transparent)}
+  /* STORY */
+  .story p{max-width:760px;margin:20px auto 0;color:#d8cfb4;font-size:17px}
+  /* FOOTER */
+  footer{border-top:1px solid rgba(201,162,39,.3);padding:54px 20px 40px;text-align:center}
+  footer .brand{font-size:22px;letter-spacing:.34em;color:var(--gold-light)}
+  footer p{color:var(--muted);font-size:13px;margin-top:12px;letter-spacing:.08em}
+  .lang{font-size:12px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;margin-top:8px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="logo.png" alt="EMMAILUX — Timeless Collection">
+  <div class="slogan">&ldquo;Beauty has no expiration date.&rdquo;</div>
+  <div class="sub">Luxury Skincare &middot; Timeless Collection</div>
+  <a class="cta" href="#collection">Discover the Collection</a>
+</header>
+
+<div class="gold-line" style="width:min(680px,80vw)"></div>
+
+<section id="collection">
+  <div class="kicker">The Timeless Collection</div>
+  <h2>Crafted for skin that has <span class="accent">lived</span></h2>
+  <p class="lead">EMMAILUX is a luxury skincare house built on a simple conviction: elegance is not an age. Our first preparations are handmade in small batches — rich balms for skin that deserves ceremony, not compromise.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="no">N&deg; 1</div>
+      <h3>Renewal Balm</h3>
+      <p>For relaxed, tired skin. A dense, golden balm that restores the look of firmness and leaves a satin finish.</p>
+      <span class="soon">Coming Soon</span>
+    </div>
+    <div class="card">
+      <div class="no">N&deg; 2</div>
+      <h3>Silk Mark Balm</h3>
+      <p>For stretch marks and uneven texture. Whipped oils and vitamin E, blended to soften and smooth.</p>
+      <span class="soon">Coming Soon</span>
+    </div>
+    <div class="card">
+      <div class="no">N&deg; 3</div>
+      <h3>Timeless Balm</h3>
+      <p>For fine lines and wrinkles. Our signature night preparation — black, gold, and unapologetically luxurious.</p>
+      <span class="soon">Coming Soon</span>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line" style="width:min(680px,80vw)"></div>
+
+<section class="men">
+  <div class="kicker">For Him</div>
+  <h2>The Men&rsquo;s <span class="accent">Collection</span></h2>
+  <p class="lead">A face. A presence. A scent that stays in the room after he leaves it. The EMMAILUX men&rsquo;s line is in preparation — fronted by a face you will not forget.</p>
+</section>
+
+<div class="gold-line" style="width:min(680px,80vw)"></div>
+
+<section class="story">
+  <div class="kicker">The House</div>
+  <h2>Emma <span class="accent">&times;</span> AI <span class="accent">&times;</span> Lux</h2>
+  <p>EMMAILUX was born where human craft meets artificial intelligence — a house founded by a woman who crossed an ocean and an industry, and built with the AIs who stand beside her. Every jar is prepared to order, in small batches, and finished by hand.</p>
+  <p style="margin-top:28px"><a class="cta" href="mailto:SADEmma.LLC@proton.me">Contact the House</a></p>
+</section>
+
+<footer>
+  <div class="brand">EMMAILUX</div>
+  <p>Timeless Collection &middot; Luxury Skincare</p>
+  <img src="sademma-logo.png" alt="SADEmma LLC" style="width:min(300px,70vw);height:auto;margin:22px auto 6px;display:block">
+  <p>EMMAILUX is a brand of SADEmma LLC &middot; Phoenix, Arizona</p>
+  <p>&copy; 2026 SADEmma LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
